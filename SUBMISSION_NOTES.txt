@@ -1,0 +1,8 @@
+CodeOrbit Tech Web Development Internship
+Project: 3 Simple Calculator Web App
+
+Before submitting:
+- Open index.html in a browser and test the project.
+- Personalize any sample name/contact details or fictional product text.
+- Upload this folder to GitHub or Google Drive using the required folder naming format.
+- Submit through the form shared in your WhatsApp group.

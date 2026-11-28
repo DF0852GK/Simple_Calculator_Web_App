@@ -1,2 +1,17 @@
-# Simple_Calculator_Web_App
-# Simple Calculator Web App  A Simple Calculator Web App developed using HTML, CSS, and JavaScript. This project provides a user-friendly and responsive interface to perform basic mathematical calculations easily and efficiently. The main objective of this project is to improve my frontend web development
+# Simple Calculator Web App
+
+A responsive basic calculator using HTML, CSS, and JavaScript. Includes addition, subtraction, multiplication, division, percent, sign toggle, delete, keyboard support, and invalid-result handling.
+
+## Run it
+Open `index.html` in a modern browser.
+
+## Test cases
+- `8 + 2 =` should show `10`
+- `9 ÷ 3 =` should show `3`
+- `5 ÷ 0 =` should show an error message
+- Use AC to clear, ⌫ to delete the last character, or Escape/Backspace on the keyboard.
+
+## Files
+- `index.html` — calculator structure and buttons
+- `style.css` — responsive calculator layout
+- `script.js` — arithmetic functions, input validation, and keyboard support

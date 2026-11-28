@@ -1,0 +1,160 @@
+@import url('https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@600;700;800&display=swap');
+
+:root {
+    --ink: #20243a;
+    --muted: #858aa1;
+    --accent: #6b5ce7;
+    --bg: #f2f3fb;
+    --line: #e9eaf3
+}
+
+* {
+    box-sizing: border-box
+}
+
+body {
+    margin: 0;
+    min-height: 100vh;
+    background: radial-gradient(circle at top left, #e8e4ff, transparent 42%), var(--bg);
+    font: 16px/1.5 'DM Sans', Arial, sans-serif;
+    color: var(--ink);
+    display: grid;
+    place-items: center;
+    padding: 1.5rem
+}
+
+.page {
+    width: min(100%, 390px)
+}
+
+.calculator {
+    background: white;
+    border: 1px solid #ffffff;
+    border-radius: 28px;
+    padding: 1.5rem;
+    box-shadow: 0 25px 80px #34345d18
+}
+
+.heading {
+    padding: .3rem .3rem 1rem
+}
+
+.eyebrow {
+    font-size: .7rem;
+    letter-spacing: .15em;
+    color: var(--accent);
+    font-weight: 800;
+    margin: 0
+}
+
+.heading h1 {
+    font: 800 1.8rem Manrope, Arial, sans-serif;
+    margin: .2rem 0
+}
+
+.display {
+    background: #f7f7fc;
+    border: 1px solid var(--line);
+    border-radius: 18px;
+    padding: 1.1rem 1rem;
+    min-height: 112px;
+    display: flex;
+    flex-direction: column;
+    align-items: flex-end;
+    justify-content: space-between;
+    margin-bottom: 1rem;
+    overflow: hidden
+}
+
+.expression {
+    font-size: .9rem;
+    color: var(--muted);
+    min-height: 1.4rem;
+    max-width: 100%;
+    overflow-wrap: anywhere
+}
+
+.result {
+    font: 700 clamp(2rem, 9vw, 2.8rem) Manrope, Arial, sans-serif;
+    max-width: 100%;
+    overflow-wrap: anywhere
+}
+
+.keys {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: .65rem
+}
+
+.key {
+    min-width: 0;
+    aspect-ratio: 1.15;
+    border: 0;
+    border-radius: 14px;
+    background: #f5f5fb;
+    color: var(--ink);
+    font: 700 1.15rem 'DM Sans', Arial, sans-serif;
+    cursor: pointer;
+    transition: transform .12s, background .12s
+}
+
+.key:hover {
+    background: #eae9fb
+}
+
+.key:active {
+    transform: scale(.96)
+}
+
+.key.utility {
+    background: #eeedff;
+    color: var(--accent)
+}
+
+.key.operator {
+    background: #f0efff;
+    color: var(--accent)
+}
+
+.key.equals {
+    background: var(--accent);
+    color: white;
+    box-shadow: 0 8px 18px #6b5ce744
+}
+
+.key.equals:hover {
+    background: #5848d6
+}
+
+.message {
+    text-align: center;
+    min-height: 1.4rem;
+    color: var(--muted);
+    font-size: .8rem;
+    margin: .9rem 0 0
+}
+
+.message.error {
+    color: #c03952
+}
+
+.footnote {
+    text-align: center;
+    color: var(--muted);
+    font-size: .8rem;
+    margin: 1.2rem 0 0
+}
+
+@media(max-width:360px) {
+    .calculator {
+        padding: 1rem
+    }
+
+    .keys {
+        gap: .45rem
+    }
+
+    .key {
+        border-radius: 11px
+    }
+}
